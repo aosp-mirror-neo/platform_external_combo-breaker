@@ -1,0 +1,20 @@
+name: "combo-breaker"
+description:
+    "Composable widget for Jetpack Compose that allows to flow text around "
+    "arbitrary shapes over multiple columns."
+
+third_party: {
+  identifier {
+    type: "Git"
+    value: "https://github.com/romainguy/combo-breaker"
+    version: "2bf16f919ced2adc0a9fc31419c68af70da2726d"
+    primary_source: true
+  }
+  version: "2bf16f919ced2adc0a9fc31419c68af70da2726d"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2026
+    month: 3
+    day: 26
+  }
+}
